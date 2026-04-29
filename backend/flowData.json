@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "node_1777466927068",
+      "type": "startNode",
+      "position": {
+        "x": 229.5,
+        "y": 73
+      },
+      "data": {
+        "label": "开始"
+      },
+      "style": {
+        "width": 74,
+        "height": 36
+      },
+      "width": 74,
+      "height": 36,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 229.5,
+        "y": 73
+      },
+      "dragging": false
+    },
+    {
+      "id": "node_1777466988651",
+      "type": "processNode",
+      "position": {
+        "x": 212,
+        "y": 149.5
+      },
+      "data": {
+        "label": "处理"
+      },
+      "style": {
+        "width": 71,
+        "height": 38
+      },
+      "width": 71,
+      "height": 38,
+      "selected": false,
+      "positionAbsolute": {
+        "x": 212,
+        "y": 149.5
+      },
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_1777466927068",
+      "sourceHandle": null,
+      "target": "node_1777466988651",
+      "targetHandle": null,
+      "animated": true,
+      "style": {
+        "stroke": "#2196f3"
+      },
+      "id": "reactflow__edge-node_1777466927068-node_1777466988651"
+    }
+  ]
+}
